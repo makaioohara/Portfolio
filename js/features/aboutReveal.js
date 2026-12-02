@@ -44,16 +44,6 @@ export function initAboutReveal() {
         scrub: 1.1,
         anticipatePin: 1,
         invalidateOnRefresh: true,
-        onLeave: () => {
-          const skills = document.querySelector("#section-skills");
-          if (!skills) return;
-
-          if (window.__portfolioLenis) {
-            window.__portfolioLenis.scrollTo(skills, { duration: 1.1 });
-          } else {
-            skills.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
-        },
       },
       defaults: { ease: "power2.inOut" },
     });

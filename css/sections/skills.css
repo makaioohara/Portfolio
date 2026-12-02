@@ -1,0 +1,112 @@
+#section-skills {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.tech-viewport {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  overflow: hidden;
+  padding-block: 4rem 2rem;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 18%,
+    #000 82%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 18%,
+    #000 82%,
+    transparent 100%
+  );
+}
+
+.tech-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 80px;
+  list-style: none;
+  margin: 0;
+  padding: 0 calc(50vw - 45px);
+  width: max-content;
+  will-change: transform;
+}
+
+.tech-item {
+  flex: 0 0 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  will-change: transform, opacity;
+}
+
+.tech-item img,
+.tech-item svg {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex: none;
+  transform-origin: 50% 100%;
+  will-change: transform;
+}
+
+.tech-item .tech-label,
+.tech-item span,
+.tech-item p,
+.tech-item figcaption {
+  margin: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+  transform-origin: 50% 0%;
+}
+
+@media (max-width: 820px) {
+  .tech-viewport {
+    padding-block: 3rem 1.5rem;
+  }
+  .tech-grid {
+    gap: 60px;
+  }
+  .tech-item img,
+  .tech-item svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #section-skills {
+    overflow: visible;
+  }
+
+  .tech-viewport {
+    overflow: visible;
+    padding-block: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .tech-grid {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0;
+    will-change: auto;
+  }
+
+  .tech-item,
+  .tech-item img,
+  .tech-item svg {
+    will-change: auto;
+  }
+}
