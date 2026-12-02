@@ -5,13 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shahriar Portfolio | DevOps Engineer & Cloud Architect</title>
     <link rel="stylesheet" href="css/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/lenis@1.3.23/dist/lenis.css"
-    />
-    <script src="https://unpkg.com/lenis@1.3.23/dist/lenis.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
     <script type="module" src="js/app.js"></script>
   </head>
   <body>
@@ -27,6 +23,20 @@
     <main id="page-content">
       <header>
         <nav class="header-nav" aria-label="Primary navigation">
+          <a
+            href="#section-home"
+            class="header-nav__logo"
+            aria-label="Shahriar Islam - home"
+            >Shahriar<br />Islam</a
+          >
+          <button
+            type="button"
+            id="header-theme-toggle"
+            class="header-theme__toggle"
+            aria-label="Switch to light theme"
+          >
+            <span class="header-theme__icon" aria-hidden="true"></span>
+          </button>
           <button
             type="button"
             id="header-nav-toggle"
@@ -38,13 +48,6 @@
             <img src="assets/images/Ham.svg" alt="" aria-hidden="true" />
           </button>
           <ul class="header-nav__list" id="header-nav-list">
-            <li>
-              <a
-                href="#section-home"
-                class="header-nav__link header-nav__link--active"
-                >HOME</a
-              >
-            </li>
             <li><a href="#section-about" class="header-nav__link">ABOUT</a></li>
             <li>
               <a href="#section-skills" class="header-nav__link">SKILLS</a>
@@ -112,81 +115,47 @@
       </header>
 
       <section class="section__container" id="section-home">
-        <div class="home-section__left">
-          <h1>I&rsquo;m Shahriar</h1>
-          <p>Devops Engineer, Cloud Architect</p>
-        </div>
         <div class="home-section__deck">
           <div class="home-section__card home-section__card--front">
-            <img src="assets/images/Photocard1.png" alt="Front Card" />
+            <img
+              src="assets/images/Photocard1.png"
+              data-theme-light-src="assets/images/Photocard1.png"
+              data-theme-dark-src="assets/images/Photocard1Dark.png"
+              alt="Front Card"
+            />
           </div>
           <div class="home-section__card home-section__card--back">
-            <img src="assets/images/Photocard2.png" alt="Back Card" />
+            <img
+              src="assets/images/Photocard2.png"
+              data-theme-light-src="assets/images/Photocard2.png"
+              data-theme-dark-src="assets/images/Photocard2Dark.png"
+              alt="Back Card"
+            />
           </div>
         </div>
       </section>
 
       <section class="section__container" id="section-about">
-        <div class="section__header reveal-section">
-          <h3>About</h3>
-          <p class="reveal-text">
-            &lt; This is where you can get to know me better and explore my
-            journey as a DevOps Engineer /&gt;
-          </p>
-        </div>
-
         <div class="about-section__deck">
-          <div class="about-section__left">
-            <div class="about-section__card">
-              <p class="about-section__card-title">Bio</p>
-              <p>
-                I am a DevOps Engineer specializing in cloud infrastructure,
-                automation, CI/CD, and IaC. I build scalable and secure systems
-                while bridging the gap between dev and ops through modern
-                engineering practices.
-              </p>
-            </div>
-            <a
-              href="mailto:shahriar.islam@example.com?subject=Resume%20Request"
-              class="about-section__card about-section__card--resume"
-            >
-              <p>My Resume&ensp;&ensp;</p>
-              <img src="assets/images/ResumeIcon.svg" alt="Resume Icon" />
-            </a>
-          </div>
+          <p class="about-section__intro blur-reveal-text">
+            Behind every seamless deployment is a thousand deliberate decisions.
+            I craft resilient infrastructure with a focus on simplicity,
+            automation, and continuous evolution building technology that's as
+            dependable as it is invisible.
+          </p>
 
-          <div class="about-section__right">
-            <div class="about-section__card about-section__card--intro">
-              <p>
-                Behind every seamless deployment is a thousand deliberate
-                decisions. I craft resilient infrastructure with a focus on
-                simplicity, automation, and continuous evolution—building
-                technology that's as dependable as it is invisible.
+          <div class="dedicated">
+            <p class="about-section__fields-label">Dedicated To :</p>
+            <div class="dedicated__stack">
+              <p class="about-section__fields dedicated__value">
+                Devops Engineering
               </p>
-            </div>
-            <div class="about-section__card about-section__card--current">
-              <p class="about-section__card-title">What I&rsquo;m Up To Now</p>
-              <div class="about-section__current-content">
-                <img src="assets/images/AboutQMark.png" alt="Question Mark" />
-                <ul>
-                  <li>
-                    <p>
-                      I&rsquo;m a student of CSE at the Daffodil International
-                      University
-                    </p>
-                  </li>
-                  <br />
-                  <li>
-                    <p>I regularly solo travel, usually for a day at a time</p>
-                  </li>
-                  <br />
-                  <li>
-                    <p>
-                      I&rsquo;m currently building a breast cancer detection AI
-                    </p>
-                  </li>
-                </ul>
-              </div>
+              <p class="about-section__fields dedicated__value">
+                Cloud Architecture
+              </p>
+              <p class="about-section__fields dedicated__value">
+                Brand Designing
+              </p>
             </div>
           </div>
         </div>
@@ -197,9 +166,6 @@
           <h3>Technical Stack</h3>
           <p class="reveal-text">Languages and tools I work with</p>
         </div>
-        <div class="skills-section__deck">
-          <img src="assets/images/TableBG.svg" alt="Skills Illustration" />
-        </div>
       </section>
 
       <section class="section__container" id="section-projects">
@@ -207,35 +173,12 @@
           <h3>My Projects</h3>
           <p class="reveal-text">Here are some of my recent works</p>
         </div>
-        <div class="projects-section__deck">
-          <div
-            class="projects-section__track"
-            id="projects-carousel-track"
-          ></div>
-        </div>
       </section>
 
       <section class="section__container" id="section-experience">
         <div class="section__header reveal-section">
           <h3>My Experience</h3>
           <p class="reveal-text">Here is my professional background</p>
-        </div>
-        <div class="experience-section__deck">
-          <div>
-            <div class="experience-section__card">
-              <p class="experience-section__card-title">Editor-In-Chief</p>
-              <p class="experience-section__card-company">Keenness Today</p>
-              <p class="experience-section__card-duration">
-                Jan 2022 - Present<br />Dhaka, Bangladesh
-              </p>
-              <p class="experience-section__card-description">
-                Capitalizing on the growing popularity of anime, a genre of
-                entertainment originating from Japan, I conceived the idea of
-                'Keenness Today,' a new model news portal dedicated to keeping
-                people informed about the latest happenings in the industry.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -248,7 +191,7 @@
               alt=""
               aria-hidden="true"
             />
-            <h3>Shahriar Islam</h3>
+            <h3>Roze Tianchen</h3>
           </div>
           <p>
             Have a project in mind, a collaboration idea, or just want to say
@@ -302,188 +245,6 @@
           />
         </div>
       </section>
-
-      <section
-        class="portfolio-photo-showcase"
-        id="section-portfolio-photo-showcase"
-      >
-        <div class="portfolio-photo-showcase__shell">
-          <div class="portfolio-photo-showcase__stage">
-            <div
-              class="portfolio-photo-showcase__track"
-              id="portfolio-photo-showcase-track"
-            >
-              <article
-                class="portfolio-photo-showcase__card portfolio-photo-showcase__card--active"
-                data-photo="story-1"
-                aria-hidden="false"
-              >
-                <img
-                  src="assets/images/Photography1.webp"
-                  alt="Portrait in luminous studio light"
-                />
-                <div class="portfolio-photo-showcase__card-overlay"></div>
-                <div class="portfolio-photo-showcase__card-content">
-                  <h3 class="portfolio-photo-showcase__title">
-                    Beneath the surface
-                  </h3>
-                  <p class="portfolio-photo-showcase__card-description">
-                    The Night Café (French: Le Café de nuit) is an oil painting
-                    created by Dutch artist Vincent van Gogh in September 1888
-                    in Arles. Its title is inscribed lower right beneath the
-                    signature.
-                  </p>
-                  <div class="portfolio-photo-showcase__card-meta-grid">
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>CAMERA</span>
-                      <strong>Nothing 3a (50mm)</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>SETTINGS</span>
-                      <strong>ISO: 1600 · SS: 30s · WB: 4500</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>PLACE</span>
-                      <strong>Tangail, Budipara</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>DATE</span>
-                      <strong>Tuesday, April 7</strong>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article
-                class="portfolio-photo-showcase__card"
-                data-photo="story-2"
-                aria-hidden="true"
-              >
-                <img
-                  src="assets/images/Photography2.webp"
-                  alt="Portrait with vibrant purple highlights"
-                />
-                <div class="portfolio-photo-showcase__card-overlay"></div>
-                <div class="portfolio-photo-showcase__card-content">
-                  <h3 class="portfolio-photo-showcase__title">
-                    Beneath the surface
-                  </h3>
-                  <p class="portfolio-photo-showcase__card-description">
-                    An architectural study focusing on textures, symmetry, and
-                    atmosphere. The frame explores how ordinary spaces can hold
-                    emotion through composition and carefully balanced light.
-                  </p>
-                  <div class="portfolio-photo-showcase__card-meta-grid">
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>CAMERA</span>
-                      <strong>Nothing 3a (50mm)</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>SETTINGS</span>
-                      <strong>ISO: 1600 · SS: 30s · WB: 4500</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>PLACE</span>
-                      <strong>Sylhet, Bangladesh</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>DATE</span>
-                      <strong>Tuesday, April 12</strong>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article
-                class="portfolio-photo-showcase__card"
-                data-photo="story-3"
-                aria-hidden="true"
-              >
-                <img
-                  src="assets/images/Photography3.webp"
-                  alt="Interior frame of a modern creative workspace"
-                />
-                <div class="portfolio-photo-showcase__card-overlay"></div>
-                <div class="portfolio-photo-showcase__card-content">
-                  <h3 class="portfolio-photo-showcase__title">
-                    Beneath the surface
-                  </h3>
-                  <p class="portfolio-photo-showcase__card-description">
-                    The Night Café (French: Le Café de nuit) is an oil painting
-                    created by Dutch artist Vincent van Gogh in September 1888
-                    in Arles. Its title is inscribed lower right beneath the
-                    signature.
-                  </p>
-                  <div class="portfolio-photo-showcase__card-meta-grid">
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>CAMERA</span>
-                      <strong>Nothing 3a (50mm)</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>SETTINGS</span>
-                      <strong>ISO: 1600 · SS: 30s · WB: 4500</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>PLACE</span>
-                      <strong>Tangail, Budipara</strong>
-                    </div>
-                    <div class="portfolio-photo-showcase__card-meta-item">
-                      <span>DATE</span>
-                      <strong>Tuesday, April 15</strong>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <div
-              class="portfolio-photo-showcase__paginator"
-              role="tablist"
-              aria-label="Photo stories"
-            >
-              <button
-                type="button"
-                class="portfolio-photo-showcase__dot"
-                data-photo-target="story-1"
-                aria-pressed="true"
-                aria-label="Show story 1"
-              ></button>
-              <button
-                type="button"
-                class="portfolio-photo-showcase__dot"
-                data-photo-target="story-2"
-                aria-pressed="false"
-                aria-label="Show story 2"
-              ></button>
-              <button
-                type="button"
-                class="portfolio-photo-showcase__dot"
-                data-photo-target="story-3"
-                aria-pressed="false"
-                aria-label="Show story 3"
-              ></button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div class="page-spinner" aria-hidden="true">
-        <img
-          src="assets/images/Spinner1.svg"
-          class="page-spinner__layer page-spinner__layer--large"
-          alt=""
-        />
-        <img
-          src="assets/images/Spinner2.svg"
-          class="page-spinner__layer page-spinner__layer--medium"
-          alt=""
-        />
-        <img
-          src="assets/images/Spinner3.svg"
-          class="page-spinner__layer page-spinner__layer--small"
-          alt=""
-        />
-      </div>
     </main>
   </body>
 </html>

@@ -6,13 +6,13 @@
 @import url("./components/nav.css");
 @import url("./sections/about.css");
 @import url("./sections/contact.css");
-@import url("./sections/experience.css");
 @import url("./sections/home.css");
-@import url("./sections/photography.css");
-@import url("./sections/projects.css");
-@import url("./sections/skills.css");
 
-section h3 {
+.section__header {
+  text-align: center;
+}
+
+.section__header h3 {
   margin-bottom: 16px;
   color: var(--pink);
   font-family: var(--ff-section-title);
@@ -21,13 +21,8 @@ section h3 {
   text-transform: uppercase;
 }
 
-.section__header {
-  text-align: center;
-}
-
 .section__header p {
   margin-bottom: 32px;
-  color: var(--white);
-  font-family: var(--ff-content);
+  color: var(--text-primary);
   font-size: var(--fs-section-desc);
 }
