@@ -1,4 +1,4 @@
-import { splitWords } from "./text/splitWords.js";
+import { splitWords } from "../text/splitWords.js";
 
 export function initAboutReveal() {
   const gsap = window.gsap;

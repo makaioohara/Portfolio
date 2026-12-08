@@ -11,9 +11,7 @@ export function initTheme() {
     if (savedTheme === "light" || savedTheme === "dark") {
       theme = savedTheme;
     }
-  } catch {
-    // Theme switching still works when storage is unavailable.
-  }
+  } catch {}
 
   function setTheme(nextTheme) {
     theme = nextTheme;
@@ -33,9 +31,7 @@ export function initTheme() {
 
     try {
       window.localStorage.setItem(THEME_STORAGE_KEY, theme);
-    } catch {
-      // Keep the selected theme for the current page session.
-    }
+    } catch {}
   }
 
   setTheme(theme);

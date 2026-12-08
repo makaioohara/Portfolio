@@ -145,3 +145,24 @@
     height: 250px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .home-section__card,
+  .home-section__deck.is-swapped .home-section__card,
+  .home-section__deck.is-reversed .home-section__card {
+    animation: none;
+    transition: none;
+  }
+
+  .home-section__deck.is-swapped .home-section__card--front,
+  .home-section__deck.is-reversed .home-section__card--back {
+    z-index: 1;
+    transform: rotate(-8deg);
+  }
+
+  .home-section__deck.is-swapped .home-section__card--back,
+  .home-section__deck.is-reversed .home-section__card--front {
+    z-index: 2;
+    transform: rotate(8deg);
+  }
+}

@@ -1,4 +1,4 @@
-import { prefersReducedMotion } from "../core/utils.js";
+import { prefersReducedMotion } from "../utils.js";
 
 const MIN_DISPLAY_MS = 2800;
 const FORCE_DISMISS_MS = 6000;
@@ -93,15 +93,17 @@ export function initLoader() {
     }, CONTENT_REVEAL_DELAY_MS);
   }
 
-  window.addEventListener(
-    "load",
-    () => {
-      const elapsed = Date.now() - startTime;
-      const remaining = Math.max(0, MIN_DISPLAY_MS - elapsed);
-      window.setTimeout(dismissLoader, remaining);
-    },
-    { once: true },
-  );
+  function scheduleDismissal() {
+    const elapsed = Date.now() - startTime;
+    const remaining = Math.max(0, MIN_DISPLAY_MS - elapsed);
+    window.setTimeout(dismissLoader, remaining);
+  }
+
+  if (document.readyState === "complete" || document.readyState === "interactive") {
+    scheduleDismissal();
+  } else {
+    window.addEventListener("load", scheduleDismissal, { once: true });
+  }
 
   window.setTimeout(dismissLoader, FORCE_DISMISS_MS);
 }

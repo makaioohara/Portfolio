@@ -1,5 +1,5 @@
-import { prefersReducedMotion } from "../core/utils.js";
-import { splitWords } from "./text/splitWords.js";
+import { prefersReducedMotion } from "../utils.js";
+import { splitWords } from "../text/splitWords.js";
 
 const WORD_CLASS = "reveal-word";
 const TEXT_SELECTOR = ".reveal-text";

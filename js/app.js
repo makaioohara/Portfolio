@@ -1,4 +1,4 @@
-import { onReady } from "./core/utils.js";
+import { onReady } from "./utils.js";
 import { initHeader } from "./features/header.js";
 import { initHome } from "./features/home.js";
 import { initLoader } from "./features/loader.js";
